@@ -1,0 +1,749 @@
+{
+ "battles_total": 354,
+ "by_day": {
+  "1": {
+   "wins": 21,
+   "n": 29,
+   "wr": 0.724
+  },
+  "2": {
+   "wins": 17,
+   "n": 30,
+   "wr": 0.567
+  },
+  "3": {
+   "wins": 24,
+   "n": 33,
+   "wr": 0.727
+  },
+  "4": {
+   "wins": 15,
+   "n": 31,
+   "wr": 0.484
+  },
+  "5": {
+   "wins": 18,
+   "n": 30,
+   "wr": 0.6
+  },
+  "6": {
+   "wins": 19,
+   "n": 31,
+   "wr": 0.613
+  },
+  "7": {
+   "wins": 24,
+   "n": 30,
+   "wr": 0.8
+  },
+  "8": {
+   "wins": 20,
+   "n": 29,
+   "wr": 0.69
+  },
+  "9": {
+   "wins": 17,
+   "n": 27,
+   "wr": 0.63
+  },
+  "10": {
+   "wins": 19,
+   "n": 27,
+   "wr": 0.704
+  },
+  "11": {
+   "wins": 11,
+   "n": 23,
+   "wr": 0.478
+  },
+  "12": {
+   "wins": 12,
+   "n": 17,
+   "wr": 0.706
+  },
+  "13": {
+   "wins": 7,
+   "n": 10,
+   "wr": 0.7
+  },
+  "14": {
+   "wins": 3,
+   "n": 7,
+   "wr": 0.429
+  }
+ },
+ "early_items": {
+  "9d043620-fcd5-40d7-94c0-208d31480562": {
+   "name": "9d043620",
+   "wins": 46,
+   "n": 69,
+   "wr": 0.667
+  },
+  "681de13d-5388-4638-b2e7-20bc566fdda1": {
+   "name": "681de13d",
+   "wins": 41,
+   "n": 67,
+   "wr": 0.612
+  },
+  "3315000c-3499-485a-85ac-70a17e3fc0bd": {
+   "name": "3315000c",
+   "wins": 39,
+   "n": 60,
+   "wr": 0.65
+  },
+  "a9adbfdc-567e-4fe6-a9e3-7eded0bc1279": {
+   "name": "a9adbfdc",
+   "wins": 32,
+   "n": 48,
+   "wr": 0.667
+  },
+  "38686c0c-ef93-4fb3-81ce-4f5f6d918f11": {
+   "name": "38686c0c",
+   "wins": 30,
+   "n": 45,
+   "wr": 0.667
+  },
+  "001092a2-3703-4f7d-b686-ce812f6622ea": {
+   "name": "001092a2",
+   "wins": 26,
+   "n": 45,
+   "wr": 0.578
+  },
+  "57347bb6-29f5-40d6-89a1-c1b4ed1a23d0": {
+   "name": "57347bb6",
+   "wins": 25,
+   "n": 39,
+   "wr": 0.641
+  },
+  "794c2d7e-f6b0-45d5-ae2c-7e31899d962e": {
+   "name": "794c2d7e",
+   "wins": 22,
+   "n": 36,
+   "wr": 0.611
+  },
+  "33c070fe-7af5-4157-b81c-a98c5cbbe4c3": {
+   "name": "33c070fe",
+   "wins": 20,
+   "n": 35,
+   "wr": 0.571
+  },
+  "04eca54a-69bf-4874-8b6d-56d284bb58be": {
+   "name": "04eca54a",
+   "wins": 13,
+   "n": 26,
+   "wr": 0.5
+  },
+  "410dbcde-16e1-4b92-9e12-cc7b9fa90600": {
+   "name": "410dbcde",
+   "wins": 20,
+   "n": 26,
+   "wr": 0.769
+  },
+  "c82b1942-e666-495e-8ed2-54ad13e15c97": {
+   "name": "c82b1942",
+   "wins": 13,
+   "n": 26,
+   "wr": 0.5
+  },
+  "6f14619e-3bf8-4b98-bf2f-1d09f0356f4e": {
+   "name": "6f14619e",
+   "wins": 16,
+   "n": 26,
+   "wr": 0.615
+  },
+  "6941b9f1-e905-438a-a943-fe0b26786f62": {
+   "name": "6941b9f1",
+   "wins": 15,
+   "n": 24,
+   "wr": 0.625
+  },
+  "e3f3f966-2f8d-47a9-a443-fb31df1554b4": {
+   "name": "e3f3f966",
+   "wins": 16,
+   "n": 24,
+   "wr": 0.667
+  },
+  "f113f6c0-7c39-412f-b797-81e565de25cb": {
+   "name": "f113f6c0",
+   "wins": 16,
+   "n": 21,
+   "wr": 0.762
+  },
+  "d32d8efd-ca3c-49d5-b9e3-dc9a6d481ed9": {
+   "name": "d32d8efd",
+   "wins": 11,
+   "n": 18,
+   "wr": 0.611
+  },
+  "d4cd0e12-e6ea-42e2-bcfa-599f2bfd1044": {
+   "name": "d4cd0e12",
+   "wins": 11,
+   "n": 15,
+   "wr": 0.733
+  },
+  "5d9c6a35-84d0-4992-a07d-3a83e39f5474": {
+   "name": "5d9c6a35",
+   "wins": 11,
+   "n": 15,
+   "wr": 0.733
+  },
+  "2230803d-e409-42a6-8f0c-8fc83f343699": {
+   "name": "Venomous Dose",
+   "wins": 9,
+   "n": 15,
+   "wr": 0.6
+  },
+  "3df1d01b-db01-4970-b045-2401382a5925": {
+   "name": "3df1d01b",
+   "wins": 10,
+   "n": 14,
+   "wr": 0.714
+  },
+  "98aa3e24-d793-408b-b20b-8ce98cd4708b": {
+   "name": "98aa3e24",
+   "wins": 7,
+   "n": 14,
+   "wr": 0.5
+  },
+  "d5a56d21-6892-4a08-b57a-1af53687ff37": {
+   "name": "Aludel",
+   "wins": 9,
+   "n": 13,
+   "wr": 0.692
+  },
+  "16b0d645-3a47-45a1-be2a-1e3ee311f33e": {
+   "name": "Regeneration Potion",
+   "wins": 9,
+   "n": 13,
+   "wr": 0.692
+  },
+  "f0b1da01-1bad-4b85-b39a-b709675a2bb3": {
+   "name": "f0b1da01",
+   "wins": 8,
+   "n": 12,
+   "wr": 0.667
+  },
+  "f9136a1a-7c98-44df-8964-4c6543113897": {
+   "name": "f9136a1a",
+   "wins": 6,
+   "n": 12,
+   "wr": 0.5
+  },
+  "df3ab573-d900-43fc-8766-21fbd43b8021": {
+   "name": "df3ab573",
+   "wins": 4,
+   "n": 11,
+   "wr": 0.364
+  },
+  "a6900350-97fd-4398-8ce9-ecc4363e673d": {
+   "name": "a6900350",
+   "wins": 5,
+   "n": 11,
+   "wr": 0.455
+  },
+  "aca8450d-9f03-44bd-87b8-28f412b1bf56": {
+   "name": "aca8450d",
+   "wins": 8,
+   "n": 10,
+   "wr": 0.8
+  },
+  "97ee275a-1fcf-4400-a197-4859af251704": {
+   "name": "97ee275a",
+   "wins": 5,
+   "n": 10,
+   "wr": 0.5
+  },
+  "da0ac18a-ddcc-441f-8f90-c3b17db1b28a": {
+   "name": "Cellar",
+   "wins": 5,
+   "n": 10,
+   "wr": 0.5
+  },
+  "ea03ebf9-d6c3-4f03-875e-ae1a75931d60": {
+   "name": "ea03ebf9",
+   "wins": 5,
+   "n": 9,
+   "wr": 0.556
+  },
+  "1afb5eef-e964-4767-b9a6-8d1a76cef645": {
+   "name": "Black Rose",
+   "wins": 8,
+   "n": 9,
+   "wr": 0.889
+  },
+  "183734bb-5fb5-4eec-b25e-2ff4e7c979cb": {
+   "name": "183734bb",
+   "wins": 5,
+   "n": 9,
+   "wr": 0.556
+  },
+  "7d2322c3-0b07-4518-84d6-1def5bfb2262": {
+   "name": "7d2322c3",
+   "wins": 6,
+   "n": 9,
+   "wr": 0.667
+  },
+  "7f8e9d2c-1a3b-4c5d-6e7f-8a9b0c1d2e3f": {
+   "name": "Life Conduit",
+   "wins": 5,
+   "n": 9,
+   "wr": 0.556
+  },
+  "7616c8b5-17d0-40fb-bc34-d663b8633e84": {
+   "name": "Ice Claw",
+   "wins": 5,
+   "n": 9,
+   "wr": 0.556
+  },
+  "719c5db8-85ff-41ca-8494-25741c8c5f1d": {
+   "name": "719c5db8",
+   "wins": 3,
+   "n": 8,
+   "wr": 0.375
+  },
+  "cbf2c5d2-9f0a-4a2e-91d1-c95bf0170262": {
+   "name": "cbf2c5d2",
+   "wins": 4,
+   "n": 8,
+   "wr": 0.5
+  },
+  "9e625714-d0a1-420d-b93b-9f8e02dfe4d7": {
+   "name": "9e625714",
+   "wins": 5,
+   "n": 8,
+   "wr": 0.625
+  },
+  "b4462dd4-2a2d-412b-b532-c47bba6f93c1": {
+   "name": "Heirlooms",
+   "wins": 3,
+   "n": 8,
+   "wr": 0.375
+  },
+  "8451b8d1-2b0f-433f-bf88-36054ff4525f": {
+   "name": "Rapid Injection System",
+   "wins": 4,
+   "n": 8,
+   "wr": 0.5
+  },
+  "4a5b6c7d-8e9f-0a1b-2c3d-4e5f6a7b8c9d": {
+   "name": "Blank Slate",
+   "wins": 5,
+   "n": 8,
+   "wr": 0.625
+  },
+  "41f1bb20-6e95-4943-b401-1f3c41ffce1f": {
+   "name": "41f1bb20",
+   "wins": 5,
+   "n": 7,
+   "wr": 0.714
+  },
+  "62a5bafc-a5c4-4fa0-a8b2-df751c29aa2c": {
+   "name": "62a5bafc",
+   "wins": 3,
+   "n": 7,
+   "wr": 0.429
+  },
+  "c5b3ece6-f5c6-4d18-962b-1a51d18a4360": {
+   "name": "c5b3ece6",
+   "wins": 7,
+   "n": 7,
+   "wr": 1.0
+  },
+  "df0c5724-7078-4a13-b211-5ecf19304f88": {
+   "name": "df0c5724",
+   "wins": 3,
+   "n": 7,
+   "wr": 0.429
+  },
+  "d5e2cff2-31b5-48eb-86ff-9543ea0c6d40": {
+   "name": "Knee Brace",
+   "wins": 5,
+   "n": 7,
+   "wr": 0.714
+  },
+  "aa97a75d-3bdf-4f1b-bc2b-457375e31e0f": {
+   "name": "Tusked Helm",
+   "wins": 3,
+   "n": 7,
+   "wr": 0.429
+  },
+  "6b1a6c54-74dc-45b2-bc99-2f15395c1204": {
+   "name": "6b1a6c54",
+   "wins": 5,
+   "n": 6,
+   "wr": 0.833
+  },
+  "b469d6e0-2283-4a17-bda9-cc1955791a77": {
+   "name": "b469d6e0",
+   "wins": 4,
+   "n": 6,
+   "wr": 0.667
+  },
+  "43f30c00-1741-4141-8fdc-eb7d597428e0": {
+   "name": "43f30c00",
+   "wins": 4,
+   "n": 6,
+   "wr": 0.667
+  },
+  "5f205c02-6bd9-4f9e-8a53-9281e0f91c52": {
+   "name": "5f205c02",
+   "wins": 1,
+   "n": 6,
+   "wr": 0.167
+  },
+  "c017c0dd-af3c-47e0-b510-3661d9dcd7f2": {
+   "name": "Stove",
+   "wins": 2,
+   "n": 6,
+   "wr": 0.333
+  },
+  "c2de4832-2ac1-4496-8d30-683096dcd7c3": {
+   "name": "c2de4832",
+   "wins": 3,
+   "n": 6,
+   "wr": 0.5
+  },
+  "ede5614d-3569-47f6-b590-a24e0ad69b1f": {
+   "name": "ede5614d",
+   "wins": 3,
+   "n": 6,
+   "wr": 0.5
+  },
+  "fe0b67aa-9eaf-472e-bf7a-00a932919084": {
+   "name": "fe0b67aa",
+   "wins": 4,
+   "n": 6,
+   "wr": 0.667
+  },
+  "2974e199-fa53-4d40-87a6-0ec6722a4aef": {
+   "name": "Rainbow Potion",
+   "wins": 5,
+   "n": 6,
+   "wr": 0.833
+  },
+  "dab80323-ad8e-4874-a333-0c4e50a55b2a": {
+   "name": "Sword Cane",
+   "wins": 3,
+   "n": 6,
+   "wr": 0.5
+  },
+  "8981892b-ce2a-43dc-a08e-2b5e8f8884fc": {
+   "name": "Shard of Obsidian",
+   "wins": 4,
+   "n": 6,
+   "wr": 0.667
+  },
+  "6b49b81d-aac0-4fb6-95f4-5bfc32a19dd3": {
+   "name": "Show Globe",
+   "wins": 4,
+   "n": 6,
+   "wr": 0.667
+  },
+  "3d05c2c8-05e5-4569-a9fd-7f351035b201": {
+   "name": "3d05c2c8",
+   "wins": 2,
+   "n": 5,
+   "wr": 0.4
+  },
+  "7eb05c4b-2389-419d-b90c-5ac9e7879774": {
+   "name": "7eb05c4b",
+   "wins": 3,
+   "n": 5,
+   "wr": 0.6
+  },
+  "0b58c58a-0701-44a2-a9b6-faf45b82ea96": {
+   "name": "0b58c58a",
+   "wins": 1,
+   "n": 5,
+   "wr": 0.2
+  },
+  "d5515ae3-b98d-4272-8add-82f441969ffe": {
+   "name": "Cooler",
+   "wins": 1,
+   "n": 5,
+   "wr": 0.2
+  },
+  "297d8e78-aaf8-4b95-a8ce-02029edda6c1": {
+   "name": "297d8e78",
+   "wins": 3,
+   "n": 5,
+   "wr": 0.6
+  },
+  "d5dd534c-68be-46df-9101-28be7ab3cb81": {
+   "name": "d5dd534c",
+   "wins": 2,
+   "n": 5,
+   "wr": 0.4
+  },
+  "04312f35-0ac9-4fd0-9118-6367be0d4690": {
+   "name": "04312f35",
+   "wins": 4,
+   "n": 5,
+   "wr": 0.8
+  },
+  "c2973ebf-fd70-4bb9-bb66-3f43f6c10243": {
+   "name": "c2973ebf",
+   "wins": 1,
+   "n": 5,
+   "wr": 0.2
+  },
+  "92f76490-4845-4d72-a610-7b676821fca9": {
+   "name": "Portable Stove",
+   "wins": 5,
+   "n": 5,
+   "wr": 1.0
+  },
+  "d7c87f38-276a-4d40-a297-fe75422c93a9": {
+   "name": "Quill and Ink",
+   "wins": 3,
+   "n": 5,
+   "wr": 0.6
+  },
+  "375ffe99-c6a2-4ab0-b328-051847259adb": {
+   "name": "Candles",
+   "wins": 2,
+   "n": 5,
+   "wr": 0.4
+  },
+  "9c722d2b-7c81-42d6-9d36-cb7954f1d9ad": {
+   "name": "Knife Sharpener",
+   "wins": 3,
+   "n": 5,
+   "wr": 0.6
+  },
+  "59965b1c-7250-4d19-90c7-490e75d7a396": {
+   "name": "Tomb of the Ancients",
+   "wins": 4,
+   "n": 5,
+   "wr": 0.8
+  },
+  "63ae7341-324b-4cb5-83ad-ee17719d4079": {
+   "name": "Cloud Wisp",
+   "wins": 3,
+   "n": 5,
+   "wr": 0.6
+  },
+  "d6c55b70-fcc7-454c-af9c-06b99d2d01e3": {
+   "name": "d6c55b70",
+   "wins": 3,
+   "n": 4,
+   "wr": 0.75
+  },
+  "7fa2b9c8-f038-44f9-8143-a4f8ee7f34bf": {
+   "name": "Piggles",
+   "wins": 3,
+   "n": 4,
+   "wr": 0.75
+  },
+  "6c80dddf-31ea-4e2a-8d7a-78c5cf672597": {
+   "name": "Worry Wart",
+   "wins": 2,
+   "n": 4,
+   "wr": 0.5
+  },
+  "ff8b9d41-9da2-41af-ae63-bd353c0ea71e": {
+   "name": "ff8b9d41",
+   "wins": 1,
+   "n": 4,
+   "wr": 0.25
+  },
+  "3f606167-f95b-4622-88ad-53503e6ef8c8": {
+   "name": "3f606167",
+   "wins": 2,
+   "n": 4,
+   "wr": 0.5
+  },
+  "d5885c75-0251-4351-867a-e5c9c865b4eb": {
+   "name": "d5885c75",
+   "wins": 2,
+   "n": 4,
+   "wr": 0.5
+  },
+  "559caaf2-db9f-40c5-b9ea-5aa6bffc7eea": {
+   "name": "559caaf2",
+   "wins": 0,
+   "n": 4,
+   "wr": 0.0
+  },
+  "fea41e28-c739-43eb-b517-de8ac096a297": {
+   "name": "fea41e28",
+   "wins": 3,
+   "n": 4,
+   "wr": 0.75
+  },
+  "00ab28d4-c3d2-420e-ba71-b88bc29f4834": {
+   "name": "00ab28d4",
+   "wins": 2,
+   "n": 4,
+   "wr": 0.5
+  },
+  "57842875-bc49-4ec9-af82-29c2dbed4087": {
+   "name": "Mortar & Pestle",
+   "wins": 2,
+   "n": 4,
+   "wr": 0.5
+  },
+  "720765c7-c0c5-4059-b3b4-53758f61338f": {
+   "name": "Thurible",
+   "wins": 2,
+   "n": 4,
+   "wr": 0.5
+  },
+  "3718910f-3b43-4c4b-8904-d1dbfce56c13": {
+   "name": "Athanor",
+   "wins": 3,
+   "n": 4,
+   "wr": 0.75
+  },
+  "c7c21196-e41e-4569-a579-25826648cdc6": {
+   "name": "GRN-W4SP",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "dd1a8882-4326-4545-88c7-e063d789f4ad": {
+   "name": "Fairies",
+   "wins": 3,
+   "n": 3,
+   "wr": 1.0
+  },
+  "55e65c01-8279-485d-9d63-79ec0c2129cb": {
+   "name": "YLW-M4NT1S",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "aaec0eb7-8bf9-4316-911b-0ba07cf9d5d0": {
+   "name": "Skewer",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "1d71b2a3-e098-4d78-9df2-58e2e2dccb2b": {
+   "name": "Gingerbread House",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "9a525285-63ae-4c79-8a3f-9b06cea65e73": {
+   "name": "9a525285",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "87bdd963-4b75-4d91-bd05-99fd5b3ad11d": {
+   "name": "87bdd963",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "cb519fbf-1f2c-4dd1-ba9b-3dc031fd7cbe": {
+   "name": "Refractor",
+   "wins": 3,
+   "n": 3,
+   "wr": 1.0
+  },
+  "7e4801dd-a475-4102-a4b0-323189841941": {
+   "name": "7e4801dd",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "349fc81f-2b3a-4d39-beaa-6a0d5105a19a": {
+   "name": "Hatchet",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "06a83b9a-9035-4b96-b3ab-c9aaa86634e8": {
+   "name": "06a83b9a",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "c2cc691a-8f35-43be-8951-c65911b08865": {
+   "name": "Retort",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "bef0a78b-b3b4-4e7b-85d3-7c42aca6379f": {
+   "name": "Potion Potion",
+   "wins": 3,
+   "n": 3,
+   "wr": 1.0
+  },
+  "f7172454-64f0-41be-954f-be57c70c3c3e": {
+   "name": "Mothmeal",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "189c31f3-1641-4e05-bf78-800e71ffc0e7": {
+   "name": "Multitool",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "a87c42a5-b21e-4179-9827-ceea46c25033": {
+   "name": "Marbles",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "49895243-8b5d-407f-9c8c-efdd05b3a34a": {
+   "name": "Money Tree",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "7e100494-97d5-4642-a867-f4cc2be6b964": {
+   "name": "PenFT",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "a05d23cb-af36-42fa-aab1-568aba7f30c6": {
+   "name": "Abacus",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "6031a849-e93e-41fb-a41f-a2c4d8be8929": {
+   "name": "Venom",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "8a9b0c1d-2e3f-4a5b-6c7d-8e9f0a1b2c3d": {
+   "name": "Idol of Decay",
+   "wins": 1,
+   "n": 3,
+   "wr": 0.333
+  },
+  "85605c06-1990-4803-8ec5-ac49cefa5adc": {
+   "name": "Philosopher's Stone",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "ae22e12a-b6a8-4199-bf1c-82bcbad8f395": {
+   "name": "Peacewrought",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "54040bca-14e5-4f6d-bfa8-b67658adda0b": {
+   "name": "Energy Potion",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  },
+  "f5ab9d64-2ba8-4210-9cf7-4564413b8d00": {
+   "name": "Broken Bottle",
+   "wins": 2,
+   "n": 3,
+   "wr": 0.667
+  }
+ }
+}

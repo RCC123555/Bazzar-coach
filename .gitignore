@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# .NET build output
+bin/
+obj/
+.vs/
+*.user
+
+# machine-local runtime artifacts
+data/coachd.log
+data/ffmpeg.zip
+data/*.png
+data/decisions.jsonl
+data/choices.jsonl
+data/probe_*.txt
+weights/state.json
+
+# OS
+Thumbs.db
+.DS_Store
